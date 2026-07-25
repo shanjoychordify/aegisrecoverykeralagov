@@ -1,0 +1,6 @@
+{
+  "name": "AegisRecovery",
+  "description": "Production-grade, security-first, HIPAA-aligned recovery support platform for substance use disorder (SUD) and caregivers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
